@@ -1,4 +1,4 @@
-# Intermediate and output file format
+## Intermediate and output file format
 
 VOCLOUD expects all intermediate files to be textual CSV (comma separated values).
 
